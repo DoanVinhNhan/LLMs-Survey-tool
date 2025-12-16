@@ -1,0 +1,368 @@
+.
+├── README.md
+├── data
+│   ├── 01_taxonomy
+│   │   └── taxonomy_20251216_130733.json
+│   ├── 02_raw_metadata
+│   │   ├── arxiv_papers_20251216_131344.json
+│   │   └── history_2024_papers_20251216.json
+│   ├── 03_pdfs
+│   │   ├── 2512.13672v1.pdf
+│   │   ├── 2512.13674v1.pdf
+│   │   ├── 2512.13676v1.pdf
+│   │   ├── 2512.13685v1.pdf
+│   │   ├── 2512.13686v1.pdf
+│   │   └── 2512.13690v1.pdf
+│   │   └── ...
+│   ├── 04_extracted_text
+│   │   ├── 2511.07869v1.txt
+│   │   ├── 2511.08923v1.txt
+│   │   ├── 2511.09844v1.txt
+│   │   ├── 2511.11346v1.txt
+│   │   └── ...
+│   ├── 05_analysis_json
+│   │   └── ...
+│   │   ├── 2512.13685v1_analysis.json
+│   │   ├── 2512.13686v1_analysis.json
+│   │   ├── 2512.13690v1_analysis.json
+│   │   └── Semken_et_al_2025_analysis.json
+│   ├── 06_final_report
+│   │   ├── survey_data_20251216.csv
+│   │   ├── survey_data_20251216.xlsx
+│   │   ├── survey_database.db
+│   │   ├── survey_dataset_master_20251216.xlsx
+│   │   └── ~$survey_dataset_master_20251216.xlsx
+│   └── Awesome-Efficient-LLM
+│       ├── README.md
+│       ├── efficient_architecture_llm.md
+│       ├── efficient_moe.md
+│       ├── efficient_plm
+│       │   └── readme.md
+│       ├── efficient_training.md
+│       ├── figures
+│       │   ├── 2ssp.png
+│       │   ├── AFPQ.png
+│       │   ├── ALPS.png
+│       │   ├── AMXFP4.png
+│       │   ├── ANPD.png
+│       │   ├── APT.png
+│       │   ├── AQAS.png
+│       │   ├── ATKD.png
+│       │   ├── AWE.png
+│       │   ├── AnyPrecisionLLM.png
+│       │   ├── ApiQ.png
+│       │   ├── AutoCompressor.png
+│       │   ├── AutoMixQ.png
+│       │   ├── BOND.png
+│       │   ├── BPD.png
+│       │   ├── BabyLLaMA.png
+│       │   ├── BiTA.png
+│       │   ├── CCEMF.png
+│       │   ├── CCM.png
+│       │   ├── CCRAG_survey.png
+│       │   ├── CD.png
+│       │   ├── CIM.png
+│       │   ├── CLA.png
+│       │   ├── CPET.png
+│       │   ├── CSDrafting.png
+│       │   ├── CacheGen.png
+│       │   ├── ChunkAttention.png
+│       │   ├── CoMD.png
+│       │   ├── CoScript.png
+│       │   ├── CoT-Max.png
+│       │   ├── ConsistentEE.png
+│       │   ├── CrossTokenizer.png
+│       │   ├── DB-LLM.png
+│       │   ├── DCP.png
+│       │   ├── DGQ.png
+│       │   ├── DISCO_2.png
+│       │   ├── DMC.png
+│       │   ├── DSI.png
+│       │   ├── DSOT.png
+│       │   ├── DaSS.png
+│       │   ├── DajeVu.png
+│       │   ├── DecoQuant.png
+│       │   ├── DeltaNet.png
+│       │   ├── DistillSpec.png
+│       │   ├── Distill_step_by_step.png
+│       │   ├── Doctor.png
+│       │   ├── EBFT.png
+│       │   ├── ESPACE.png
+│       │   ├── EXAQ.png
+│       │   ├── EdgeQAT.png
+│       │   ├── EntropyRank.png
+│       │   ├── EoTD.png
+│       │   ├── FDT.png
+│       │   ├── FP6-LLM.png
+│       │   ├── FPTQ.png
+│       │   ├── FREE.png
+│       │   ├── FalsePromise.png
+│       │   ├── FastCoT.png
+│       │   ├── FastGen.png
+│       │   ├── Flab-Pruner.png
+│       │   ├── FlashAttention2.png
+│       │   ├── FlashDecoding++.png
+│       │   ├── FlashLLM.png
+│       │   ├── GBLM-Pruner.png
+│       │   ├── GCD.png
+│       │   ├── GKD.png
+│       │   ├── GPT-Zip.png
+│       │   ├── GPT4AIGChip.png
+│       │   ├── GPTQ.png
+│       │   ├── GuidedQuant.png
+│       │   ├── HGRN.png
+│       │   ├── HO-Ring.png
+│       │   ├── I-LLM.png
+│       │   ├── ICAE.png
+│       │   ├── IDP.png
+│       │   ├── KVQuant.png
+│       │   ├── KV_compression.png
+│       │   ├── L4Q.png
+│       │   ├── LCKV.png
+│       │   ├── LESS.png
+│       │   ├── LITE.png
+│       │   ├── LLM-FP4.png
+│       │   ├── LLM-KICK.png
+│       │   ├── LLM-MPQ.png
+│       │   ├── LLM-QAT.png
+│       │   ├── LLM-ROM.png
+│       │   ├── LLM-shearing.png
+│       │   ├── LLMZip.png
+│       │   ├── LLM_MoT_cascade.png
+│       │   ├── LPLR.png
+│       │   ├── LQ-LoRA.png
+│       │   ├── LRC.png
+│       │   ├── LTE.png
+│       │   ├── LaCo.png
+│       │   ├── LayerSkip.png
+│       │   ├── LinguGKD.png
+│       │   ├── LoMA.png
+│       │   ├── LoNAS.png
+│       │   ├── LoRAPrune.png
+│       │   ├── LoRAShear.png
+│       │   ├── LoRC.png
+│       │   ├── LoRD.png
+│       │   ├── LoSparse.png
+│       │   ├── LoftQ.png
+│       │   ├── Lookahead.png
+│       │   ├── MBPP.png
+│       │   ├── MCQ.png
+│       │   ├── MLFS.png
+│       │   ├── MOE-Infinity.png
+│       │   ├── Mamba-Shedder.png
+│       │   ├── Mamba.png
+│       │   ├── Mamba2.png
+│       │   ├── MiniMA.png
+│       │   ├── MixDistill.png
+│       │   ├── MoFQ.png
+│       │   ├── MobileLLM.png
+│       │   ├── ModelSpecialization.png
+│       │   ├── ModuLoRA.png
+│       │   ├── MultiPruner.png
+│       │   ├── NASH.png
+│       │   ├── NormTweaking.png
+│       │   ├── OCaTS.png
+│       │   ├── OWQ.png
+│       │   ├── OdysseyLLM.png
+│       │   ├── OmniKV.png
+│       │   ├── OneBit.png
+│       │   ├── OpenBA.png
+│       │   ├── P-RGE.png
+│       │   ├── PAT.png
+│       │   ├── PB-LLM.png
+│       │   ├── PEQA.png
+│       │   ├── PERP.png
+│       │   ├── PaD.png
+│       │   ├── PalmBench.png
+│       │   ├── ProPD.png
+│       │   ├── PromptKD.png
+│       │   ├── PromptMix.png
+│       │   ├── PruningAccuracyPredictor.png
+│       │   ├── PyramidInfer.png
+│       │   ├── Q-BaRA.png
+│       │   ├── QFT.png
+│       │   ├── QJL.png
+│       │   ├── QLLM.png
+│       │   ├── QT.png
+│       │   ├── QuIP.png
+│       │   ├── QuIP_sign.png
+│       │   ├── QuantEase.png
+│       │   ├── QuantizationStrategies.png
+│       │   ├── QuantizedEmpirical.png
+│       │   ├── RDRec.png
+│       │   ├── RIA.png
+│       │   ├── RLCD.png
+│       │   ├── RSD.png
+│       │   ├── ResQ.png
+│       │   ├── RetNet.png
+│       │   ├── RetriKT.png
+│       │   ├── SCOTT.png
+│       │   ├── SCoTD.png
+│       │   ├── SDFT.png
+│       │   ├── SFSD-LLM.png
+│       │   ├── SKVQ.png
+│       │   ├── SLEB.png
+│       │   ├── SMoA.png
+│       │   ├── SPEED.png
+│       │   ├── SQFT.png
+│       │   ├── ScalingEfficientLLM.png
+│       │   ├── Sci-COT.png
+│       │   ├── Scissorhands.png
+│       │   ├── Setwise.png
+│       │   ├── Shears.png
+│       │   ├── ShortenedLLaMA.png
+│       │   ├── SiDA.png
+│       │   ├── SignRound.png
+│       │   ├── SkipDecode.png
+│       │   ├── SliceGPT.png
+│       │   ├── SmoothQuant+.png
+│       │   ├── SoT.png
+│       │   ├── SpQR.png
+│       │   ├── SparQ.png
+│       │   ├── SparseFrontier.png
+│       │   ├── SpeculativeStreaming.png
+│       │   ├── SquareHead.png
+│       │   ├── SqueezeLLM.png
+│       │   ├── StagedSpec.png
+│       │   ├── TAPIR.png
+│       │   ├── TCRA-LLM.png
+│       │   ├── TEQ.png
+│       │   ├── TT-SVD.png
+│       │   ├── TTT.png
+│       │   ├── Tandem.png
+│       │   ├── Teach_Small_LM_COT.png
+│       │   ├── TeacherFreeLLM.png
+│       │   ├── Titans.png
+│       │   ├── UniversalNER.png
+│       │   ├── VPTQ.png
+│       │   ├── VTrans.png
+│       │   ├── WKVQuant.png
+│       │   ├── YOCO.png
+│       │   ├── ZeroQuant-FP.png
+│       │   ├── abq-llm.png
+│       │   ├── adakv.png
+│       │   ├── admm.png
+│       │   ├── agile.png
+│       │   ├── atom.png
+│       │   ├── bolaco.png
+│       │   ├── bonsai.png
+│       │   ├── cacheblend-pic.png
+│       │   ├── cachecraft.png
+│       │   ├── cachefocus.png
+│       │   ├── cachegen-snapshot.png
+│       │   ├── cacheprior.png
+│       │   ├── canonical_tensor_decomposition.png
+│       │   ├── chai.png
+│       │   ├── clover.png
+│       │   ├── compress_rank.png
+│       │   ├── compresso.png
+│       │   ├── concept_RAG.png
+│       │   ├── copy_icl.png
+│       │   ├── cross-layer-kv.png
+│       │   ├── disco.png
+│       │   ├── distill_event.png
+│       │   ├── dynmoe.png
+│       │   ├── e-sparse.png
+│       │   ├── epic_img.png
+│       │   ├── eval_safety.png
+│       │   ├── evopress.png
+│       │   ├── exflow.png
+│       │   ├── exploiting_llm_quantization.png
+│       │   ├── fast-2-bit.png
+│       │   ├── flashattention3.png
+│       │   ├── high_sparsity_pretraining.png
+│       │   ├── homer.png
+│       │   ├── hybridLLM.png
+│       │   ├── hymba.png
+│       │   ├── impossible_distillation.png
+│       │   ├── junk_DNA.png
+│       │   ├── kcache.png
+│       │   ├── kd_close_source.png
+│       │   ├── kvzip.png
+│       │   ├── learn-to-reason.png
+│       │   ├── lillama.png
+│       │   ├── llm_pruner.png
+│       │   ├── llma.png
+│       │   ├── longctx_bench.png
+│       │   ├── longllmlingua.png
+│       │   ├── mamba_drafters.png
+│       │   ├── megalodon.png
+│       │   ├── minicache.png
+│       │   ├── minillm.png
+│       │   ├── mixtral_offloading.png
+│       │   ├── multiflow.png
+│       │   ├── neuroal.png
+│       │   ├── nugget2D.png
+│       │   ├── omniquant.png
+│       │   ├── outliersuppression.png
+│       │   ├── parrot.png
+│       │   ├── preble.png
+│       │   ├── pv-tuning.png
+│       │   ├── qllm-eval.png
+│       │   ├── qlora.png
+│       │   ├── quantized-lm-confidence.png
+│       │   ├── recall_and_icl.png
+│       │   ├── reform.png
+│       │   ├── relu2wins.png
+│       │   ├── relufication.png
+│       │   ├── rethink-AKL.png
+│       │   ├── selective-cloud-llm-assistance.png
+│       │   ├── selective_context.png
+│       │   ├── sensitivity_sparse.png
+│       │   ├── simba.png
+│       │   ├── sparsegpt.png
+│       │   ├── speccascade.png
+│       │   ├── spinquant.png
+│       │   ├── stand.png
+│       │   ├── survey_xunyu.png
+│       │   ├── switch.png
+│       │   ├── switchhead.png
+│       │   ├── unrolled.png
+│       │   ├── watermark_quant.png
+│       │   ├── zephyr.png
+│       │   ├── zeroquant-6bit.png
+│       │   ├── zeroquant-v2.png
+│       │   └── zipcache.png
+│       ├── generate_item.py
+│       ├── hardware.md
+│       ├── inference_acceleration.md
+│       ├── knowledge_distillation.md
+│       ├── kv_cache_compression.md
+│       ├── leaderboard.md
+│       ├── low_rank_decomposition.md
+│       ├── project
+│       │   └── readme.md
+│       ├── pruning.md
+│       ├── quantization.md
+│       ├── survey.md
+│       ├── text_compression.md
+│       └── tuning.md
+├── logs
+├── main.py
+├── model.py
+├── notebooks
+│   ├── nb1.ipynb
+│   └── refs.bib
+├── requirements.txt
+├── run_pipeline.py
+├── src
+│   ├── analysis
+│   │   ├── __pycache__
+│   │   │   └── gemini_analyzer.cpython-310.pyc
+│   │   └── gemini_analyzer.py
+│   ├── discovery
+│   │   └── taxonomy_generator.py
+│   ├── harvesting
+│   │   ├── arxiv_fetcher.py
+│   │   ├── extract_from_awesome.py
+│   │   └── time_travel_fetcher.py
+│   ├── processing
+│   │   ├── __pycache__
+│   │   │   └── pdf_processor.cpython-310.pyc
+│   │   └── pdf_processor.py
+│   ├── reporting
+│   │   └── report_generator.py
+│   └── utils
+└── tree.txt
+
+23 directories, 1666 files

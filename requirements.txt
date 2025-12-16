@@ -1,0 +1,26 @@
+# AI & LLM APIs
+google-generativeai>=0.3.0  # Gọi Gemini API
+openai>=1.0.0               # (Optional) Nếu muốn so sánh
+langchain                   # Để quản lý luồng prompt dễ hơn (Optional)
+
+# Data Harvesting (Search & Download)
+arxiv                       # Thư viện chính chủ để quét arXiv
+requests                    # Gọi HTTP requests
+beautifulsoup4              # Parse HTML nếu cần cào web
+serpapi                     # (Optional) Google Scholar API (nếu cần quét sâu)
+semanticscholar             # (Optional) Semantic Scholar API
+
+# PDF Processing
+pymupdf                     # (fitz) Công cụ nhanh nhất để trích xuất text từ PDF
+pypdf                       # Backup plan cho xử lý PDF
+
+# Data Management
+pandas                      # Lưu bảng so sánh, export CSV/Excel
+numpy
+tqdm                        # Hiển thị thanh tiến trình (progress bar) khi tải 100 bài
+python-dotenv               # Quản lý API Key bảo mật
+tenacity                    # Tự động retry khi gọi API bị lỗi mạng
+
+# Utilities
+matplotlib                  # Vẽ biểu đồ thống kê
+seaborn

@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.env
+data/03_pdfs/*
+data/04_extracted_text/*
+data/05_analysis_json/*
+.DS_Store

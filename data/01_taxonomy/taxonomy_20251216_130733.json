@@ -1,0 +1,634 @@
+{
+    "taxonomy_version": "1.0",
+    "search_queries": [
+        {
+            "topic": "1-bit LLM Architectures and Energy Efficiency",
+            "rationale": "1-bit models like BitNet b1.58 drastically reduce memory and computational costs by replacing matrix multiplications with additions, leading to significant energy savings during inference.",
+            "google_scholar_queries": [
+                "\"BitNet b1.58\" energy consumption OR power efficiency",
+                "\"1-bit Large Language Models\" (2024 OR 2025)",
+                "\"Binary LLM\" OR \"Ternary LLM\" inference latency AND energy"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL",
+                "cs.AR"
+            ],
+            "keywords": [
+                "BitNet",
+                "1-bit LLM",
+                "Binary Neural Network",
+                "Energy Efficiency",
+                "Quantization"
+            ]
+        },
+        {
+            "topic": "Low-bit (2-bit, 3-bit) Quantization for LLMs",
+            "rationale": "Moving below 4-bit precision offers a compelling trade-off between model accuracy and significant reductions in memory footprint and energy usage, crucial for edge deployment.",
+            "google_scholar_queries": [
+                "\"2-bit LLM quantization\" OR \"3-bit LLM quantization\" (2024 OR 2025)",
+                "\"sub-4-bit quantization\" large language model performance",
+                "\"extreme quantization\" LLM energy efficiency"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Quantization",
+                "2-bit",
+                "3-bit",
+                "Low-bit",
+                "LLM",
+                "Efficiency"
+            ]
+        },
+        {
+            "topic": "Activation-aware Weight Quantization (AWQ)",
+            "rationale": "AWQ protects salient weights from quantization errors, enabling accurate low-bit quantization with minimal fine-tuning, thus reducing the computational cost of model compression.",
+            "google_scholar_queries": [
+                "\"Activation-aware Weight Quantization\" OR \"AWQ\" LLM efficiency",
+                "\"AWQ\" performance on (NeurIPS 2024 OR ICLR 2025)",
+                "low-bit quantization LLM \"AWQ\""
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "AWQ",
+                "Quantization",
+                "Model Compression",
+                "Post-Training Quantization"
+            ]
+        },
+        {
+            "topic": "Post-Training Quantization (GPTQ, SpQR)",
+            "rationale": "PTQ methods like GPTQ and SpQR allow for model compression without costly retraining, making sustainability accessible for already-trained large models.",
+            "google_scholar_queries": [
+                "\"GPTQ\" OR \"SpQR\" energy consumption analysis",
+                "\"Post-Training Quantization\" for LLMs (2024 OR 2025)",
+                "\"Sparse-Quantized Representation\" OR \"SpQR\" LLM"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "GPTQ",
+                "SpQR",
+                "PTQ",
+                "Quantization",
+                "Sparsity",
+                "LLM"
+            ]
+        },
+        {
+            "topic": "Structured Pruning for LLMs",
+            "rationale": "Structured pruning removes entire blocks (heads, layers), leading to measurable speedups and energy reduction on standard hardware, unlike unstructured pruning.",
+            "google_scholar_queries": [
+                "\"Structured Pruning\" LLM energy efficiency",
+                "\"LLM-Pruner\" OR \"head pruning\" OR \"layer pruning\" inference speedup",
+                "efficient LLM pruning techniques (2024 OR 2025)"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Structured Pruning",
+                "LLM-Pruner",
+                "Sparsity",
+                "Model Compression",
+                "Efficiency"
+            ]
+        },
+        {
+            "topic": "Unstructured & Dynamic Sparsity in LLMs",
+            "rationale": "Techniques like Wanda and Deja Vu introduce sparsity dynamically or based on weights' magnitude, reducing FLOPs and memory access costs during inference.",
+            "google_scholar_queries": [
+                "\"Wanda\" pruning LLM efficiency",
+                "\"Deja Vu: Contextual Sparsity for LLMs\"",
+                "\"dynamic sparsity\" OR \"unstructured sparsity\" LLM inference energy"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Wanda",
+                "Deja Vu",
+                "Sparsity",
+                "Pruning",
+                "Dynamic Sparsity",
+                "Contextual Sparsity"
+            ]
+        },
+        {
+            "topic": "Knowledge Distillation for Efficient LLMs",
+            "rationale": "Distilling knowledge from a large teacher model to a smaller student model is a key strategy for creating compact, fast, and energy-efficient models without training from scratch.",
+            "google_scholar_queries": [
+                "\"knowledge distillation\" for large language models energy",
+                "\"step-by-step distillation\" LLM",
+                "\"black-box distillation\" vs \"white-box distillation\" LLM efficiency"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Knowledge Distillation",
+                "Student Model",
+                "Teacher Model",
+                "Model Compression"
+            ]
+        },
+        {
+            "topic": "State Space Models (Mamba, Mamba-2)",
+            "rationale": "SSMs like Mamba avoid the quadratic complexity of Transformer attention, enabling linear-time processing of long sequences with significantly lower computational and energy costs.",
+            "google_scholar_queries": [
+                "\"Mamba\" OR \"Mamba-2\" energy consumption vs Transformer",
+                "\"State Space Model\" LLM efficiency (2024 OR 2025)",
+                "\"selective state space\" model inference latency"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Mamba",
+                "Mamba-2",
+                "SSM",
+                "State Space Model",
+                "Efficient Architecture",
+                "Transformer Alternative"
+            ]
+        },
+        {
+            "topic": "Hybrid SSM-Transformer Architectures",
+            "rationale": "Hybrid models (e.g., with Hybrid Heads like Hymba) aim to combine the strengths of SSMs (efficiency) and Transformers (performance), offering a balanced approach to sustainable model design.",
+            "google_scholar_queries": [
+                "\"Hybrid Heads\" \"Mamba\" OR \"Hymba\"",
+                "\"Hybrid SSM-Transformer\" architecture efficiency",
+                "combining state space models and attention for efficient LLMs"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Hymba",
+                "Hybrid Architecture",
+                "SSM",
+                "Transformer",
+                "Efficiency"
+            ]
+        },
+        {
+            "topic": "Linear Attention Mechanisms (RWKV, RetNet)",
+            "rationale": "Linear attention models approximate the standard attention mechanism with linear complexity, drastically reducing compute for long sequences, which is critical for sustainable long-context LLMs.",
+            "google_scholar_queries": [
+                "\"RWKV\" OR \"RetNet\" inference energy analysis",
+                "\"Linear Attention\" large language model sustainability",
+                "\"Receptance Weighted Key Value\" OR \"RWKV\" performance (2024 OR 2025)"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "RWKV",
+                "RetNet",
+                "Linear Attention",
+                "Efficient Architecture",
+                "Long Context"
+            ]
+        },
+        {
+            "topic": "Sparse Mixture-of-Experts (MoE) for Inference",
+            "rationale": "Sparse MoE models like Mixtral activate only a fraction of their parameters per token, leading to much lower FLOPs and energy consumption during inference compared to dense models of similar size.",
+            "google_scholar_queries": [
+                "\"Mixture of Experts\" OR \"MoE\" inference energy efficiency",
+                "\"Mixtral\" OR \"Qwen-MoE\" performance analysis",
+                "\"Sparse MoE\" routing algorithms for low latency"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "MoE",
+                "Mixture of Experts",
+                "Mixtral",
+                "Sparsity",
+                "Conditional Computation"
+            ]
+        },
+        {
+            "topic": "MoE Expert Offloading and Memory Management",
+            "rationale": "Efficiently managing MoE experts, such as offloading inactive ones to slower memory, is crucial for reducing the memory footprint and energy cost of serving large MoE models.",
+            "google_scholar_queries": [
+                "\"MoE expert offloading\" memory efficiency",
+                "\"Mixture of Experts\" inference system optimization",
+                "serving large MoE models with limited resources"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.AR",
+                "cs.DC"
+            ],
+            "keywords": [
+                "MoE",
+                "Expert Offloading",
+                "Memory Management",
+                "Inference Systems",
+                "Sustainability"
+            ]
+        },
+        {
+            "topic": "Speculative Decoding for Low Latency",
+            "rationale": "Speculative decoding uses a smaller, faster model to draft tokens that are then verified by the larger model, reducing the number of slow forward passes and saving significant energy per generated sequence.",
+            "google_scholar_queries": [
+                "\"Speculative Decoding\" OR \"Speculative Sampling\" energy reduction",
+                "\"Medusa\" OR \"EAGLE\" LLM inference acceleration",
+                "\"Lookahead decoding\" performance analysis (2024 OR 2025)"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Speculative Decoding",
+                "Medusa",
+                "EAGLE",
+                "Lookahead Decoding",
+                "Inference Optimization"
+            ]
+        },
+        {
+            "topic": "PagedAttention and KV Cache Memory Efficiency",
+            "rationale": "Systems like vLLM with PagedAttention manage the KV cache efficiently, reducing memory fragmentation and waste. This allows for higher throughput and lower energy per request.",
+            "google_scholar_queries": [
+                "\"PagedAttention\" OR \"vLLM\" throughput and energy",
+                "\"KV Cache\" memory management for LLM serving",
+                "reducing memory overhead of LLM inference"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.DC",
+                "cs.AR"
+            ],
+            "keywords": [
+                "PagedAttention",
+                "vLLM",
+                "KV Cache",
+                "Inference System",
+                "Memory Efficiency"
+            ]
+        },
+        {
+            "topic": "KV Cache Quantization and Compression",
+            "rationale": "Compressing the KV cache, a major memory bottleneck, through quantization or other methods (like H2O) directly reduces memory footprint and data movement, saving energy.",
+            "google_scholar_queries": [
+                "\"KV Cache quantization\" OR \"KV Cache compression\"",
+                "\"H2O: Heavy-Hitter Oracle\" KV cache",
+                "low-bit quantization for attention key-value cache"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "KV Cache",
+                "Quantization",
+                "Compression",
+                "H2O",
+                "Memory Optimization"
+            ]
+        },
+        {
+            "topic": "I/O-Aware Attention Mechanisms (FlashAttention)",
+            "rationale": "FlashAttention and its successors optimize attention computation by minimizing slow memory I/O, leading to dramatic speedups and energy savings on modern GPUs without approximation.",
+            "google_scholar_queries": [
+                "\"FlashAttention-3\" OR \"FlashAttention\" energy efficiency",
+                "\"I/O-aware attention\" algorithm",
+                "hardware-aware attention mechanism for LLMs (2024)"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.AR"
+            ],
+            "keywords": [
+                "FlashAttention",
+                "Attention Mechanism",
+                "I/O Aware",
+                "GPU Optimization",
+                "Energy Efficiency"
+            ]
+        },
+        {
+            "topic": "Ring Attention for Sustainable Long Context",
+            "rationale": "Ring Attention partitions long sequences across multiple devices, enabling context lengths that would be impossible on a single accelerator, reducing the need for re-computation and saving energy.",
+            "google_scholar_queries": [
+                "\"Ring Attention\" long context LLM efficiency",
+                "distributed attention mechanisms for extreme context length",
+                "energy cost of long-context LLMs"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.DC"
+            ],
+            "keywords": [
+                "Ring Attention",
+                "Long Context",
+                "Distributed Computing",
+                "Memory Efficiency"
+            ]
+        },
+        {
+            "topic": "Energy Consumption Metrics for LLMs",
+            "rationale": "Standardizing metrics like Joules/token or Power-Performance-per-Dollar is essential for a fair and rigorous comparison of different LLM optimization techniques from a sustainability perspective.",
+            "google_scholar_queries": [
+                "\"Joules per token\" OR \"energy per token\" LLM benchmark",
+                "measuring energy consumption of large language models",
+                "sustainable AI metrics for LLMs"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.PF"
+            ],
+            "keywords": [
+                "Energy Consumption",
+                "Metrics",
+                "Joules/token",
+                "Sustainability",
+                "Benchmarking",
+                "Green AI"
+            ]
+        },
+        {
+            "topic": "Carbon Footprint Analysis of LLMs",
+            "rationale": "Quantifying the end-to-end carbon footprint (training, fine-tuning, inference) is crucial for understanding the environmental impact of LLMs and guiding research towards truly green AI.",
+            "google_scholar_queries": [
+                "\"carbon footprint\" OR \"CO2 emissions\" large language model training",
+                "life cycle assessment of LLM inference",
+                "sustainable LLM deployment carbon analysis (2024 OR 2025)"
+            ],
+            "arxiv_categories": [
+                "cs.CY",
+                "cs.LG"
+            ],
+            "keywords": [
+                "Carbon Footprint",
+                "Sustainability",
+                "Green AI",
+                "Environmental Impact",
+                "LLM"
+            ]
+        },
+        {
+            "topic": "FLOPs vs. Real-World Energy Efficiency",
+            "rationale": "FLOPs can be a misleading proxy for energy use. Research that correlates theoretical FLOPs with actual measured energy consumption is vital for identifying genuinely sustainable models.",
+            "google_scholar_queries": [
+                "\"FLOPs are a poor proxy for LLM energy\"",
+                "benchmarking LLM energy vs FLOPs",
+                "\"roofline model\" for LLM energy efficiency"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.PF",
+                "cs.AR"
+            ],
+            "keywords": [
+                "FLOPs",
+                "Energy Efficiency",
+                "Benchmarking",
+                "Performance Metrics",
+                "Hardware Utilization"
+            ]
+        },
+        {
+            "topic": "LLM Deployment on Edge Devices",
+            "rationale": "Running LLMs on-device (e.g., mobile phones) drastically reduces data transmission and reliance on energy-intensive data centers, representing a key vector for sustainable AI.",
+            "google_scholar_queries": [
+                "\"LLM on edge\" OR \"on-device LLM\" energy consumption",
+                "\"MobileLLM\" OR \"EdgeLLM\" architecture",
+                "efficient LLM inference on mobile devices (2024 OR 2025)"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.AR"
+            ],
+            "keywords": [
+                "Edge AI",
+                "On-Device AI",
+                "MobileLLM",
+                "TinyML",
+                "Resource-Constrained"
+            ]
+        },
+        {
+            "topic": "NPU/TPU Optimization for LLM Inference",
+            "rationale": "Co-designing LLM operations to leverage specialized hardware like NPUs and TPUs can yield orders-of-magnitude improvements in energy efficiency compared to general-purpose CPUs or GPUs.",
+            "google_scholar_queries": [
+                "\"NPU optimization\" for LLM inference",
+                "energy efficient LLM on \"Google TPU\" OR \"Apple Neural Engine\"",
+                "hardware acceleration for sustainable LLMs"
+            ],
+            "arxiv_categories": [
+                "cs.AR",
+                "cs.LG"
+            ],
+            "keywords": [
+                "NPU",
+                "TPU",
+                "Hardware Acceleration",
+                "Co-design",
+                "Energy Efficiency"
+            ]
+        },
+        {
+            "topic": "Multi-Query & Grouped-Query Attention",
+            "rationale": "MQA and GQA reduce the size of the Key and Value projections in the KV cache, directly lowering the memory bandwidth requirements and energy consumption during decoding.",
+            "google_scholar_queries": [
+                "\"Grouped-Query Attention\" OR \"GQA\" energy efficiency",
+                "\"Multi-Query Attention\" OR \"MQA\" memory savings",
+                "efficient attention variants for LLM inference"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Grouped-Query Attention",
+                "Multi-Query Attention",
+                "GQA",
+                "MQA",
+                "KV Cache",
+                "Efficiency"
+            ]
+        },
+        {
+            "topic": "Quantization-Aware Training (QAT) for LLMs",
+            "rationale": "While more expensive than PTQ, QAT can achieve higher accuracy at very low bit-widths by simulating quantization effects during training, enabling more aggressive and efficient models.",
+            "google_scholar_queries": [
+                "\"Quantization-Aware Training\" for large language models",
+                "\"QAT\" vs \"PTQ\" for LLM energy efficiency",
+                "training low-bit LLMs with QAT (2024 OR 2025)"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "QAT",
+                "Quantization-Aware Training",
+                "Quantization",
+                "Model Training",
+                "Efficiency"
+            ]
+        },
+        {
+            "topic": "Sustainable AI Benchmarking Suites",
+            "rationale": "Comprehensive benchmarks that evaluate models not just on accuracy but also on energy, latency, and memory across diverse hardware are needed to drive the field towards sustainability.",
+            "google_scholar_queries": [
+                "\"sustainable AI benchmark\" OR \"green AI benchmark\"",
+                "\"MLPerf\" energy efficiency for LLMs",
+                "benchmarking suite for efficient large language models"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.PF"
+            ],
+            "keywords": [
+                "Benchmark",
+                "Sustainable AI",
+                "Green AI",
+                "MLPerf",
+                "Evaluation",
+                "Metrics"
+            ]
+        },
+        {
+            "topic": "Hardware-Software Co-design for Sustainable LLMs",
+            "rationale": "This holistic approach involves designing algorithms, software, and hardware in tandem to maximize energy efficiency, moving beyond isolated software-only optimizations.",
+            "google_scholar_queries": [
+                "\"hardware-software co-design\" for sustainable LLMs",
+                "\"energy-efficient hardware\" for large language models",
+                "\"algorithm-hardware co-design\" for AI accelerators (2024)"
+            ],
+            "arxiv_categories": [
+                "cs.AR",
+                "cs.LG",
+                "cs.DC"
+            ],
+            "keywords": [
+                "Co-design",
+                "Hardware Acceleration",
+                "Sustainable AI",
+                "Systems",
+                "FPGA",
+                "ASIC"
+            ]
+        },
+        {
+            "topic": "Efficient Fine-tuning Techniques (LoRA, QLoRA)",
+            "rationale": "Parameter-Efficient Fine-Tuning (PEFT) methods like LoRA, especially when combined with quantization (QLoRA), dramatically reduce the computational and energy cost of adapting LLMs to new tasks.",
+            "google_scholar_queries": [
+                "\"QLoRA\" energy consumption during fine-tuning",
+                "\"Parameter-Efficient Fine-Tuning\" OR \"PEFT\" sustainability",
+                "low-energy LLM adaptation methods"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "LoRA",
+                "QLoRA",
+                "PEFT",
+                "Fine-tuning",
+                "Efficiency",
+                "Adaptation"
+            ]
+        },
+        {
+            "topic": "Data Efficiency and Curriculum Learning",
+            "rationale": "Reducing the energy cost of training requires not just efficient models but also efficient data usage. Techniques like curriculum learning can speed up convergence, saving total training energy.",
+            "google_scholar_queries": [
+                "\"data-efficient\" LLM training energy",
+                "\"curriculum learning\" for faster LLM convergence",
+                "reducing training data for sustainable language models"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Data Efficiency",
+                "Curriculum Learning",
+                "Training Optimization",
+                "Sustainability"
+            ]
+        },
+        {
+            "topic": "Low-Rank Factorization in LLMs",
+            "rationale": "Decomposing large weight matrices into smaller, low-rank matrices reduces the total parameter count and replaces expensive matrix multiplications with more efficient operations, saving energy.",
+            "google_scholar_queries": [
+                "\"low-rank factorization\" OR \"matrix decomposition\" LLM efficiency",
+                "\"LoRA\" for efficient inference",
+                "compressing LLMs with low-rank adaptation"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Low-Rank Factorization",
+                "LoRA",
+                "Model Compression",
+                "Matrix Decomposition"
+            ]
+        },
+        {
+            "topic": "Energy Impact of Retrieval-Augmented Generation (RAG)",
+            "rationale": "While RAG can improve accuracy, the energy cost of the retrieval step must be considered. Research on efficient retrievers is key to making RAG a sustainable solution.",
+            "google_scholar_queries": [
+                "\"Retrieval-Augmented Generation\" OR \"RAG\" energy consumption",
+                "energy efficiency of dense vs sparse retrievers in RAG",
+                "sustainable RAG pipelines for LLMs"
+            ],
+            "arxiv_categories": [
+                "cs.IR",
+                "cs.CL",
+                "cs.LG"
+            ],
+            "keywords": [
+                "RAG",
+                "Retrieval-Augmented Generation",
+                "Energy Efficiency",
+                "Information Retrieval"
+            ]
+        },
+        {
+            "topic": "Algorithmic Optimizations for LLM Training",
+            "rationale": "Innovations in optimizers (e.g., Sophia, AdamW) and training schedules can reduce the total number of steps required to train a model, leading to substantial energy savings.",
+            "google_scholar_queries": [
+                "efficient optimizers for LLM training energy",
+                "reducing training time of large language models (2024)",
+                "sustainable LLM pre-training strategies"
+            ],
+            "arxiv_categories": [
+                "cs.LG",
+                "cs.CL"
+            ],
+            "keywords": [
+                "Training Efficiency",
+                "Optimizer",
+                "Convergence",
+                "Pre-training",
+                "Sustainability"
+            ]
+        }
+    ]
+}
